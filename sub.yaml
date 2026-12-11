@@ -1,5 +1,5 @@
 # 海湾情报局 · 每日免费节点（本机实测版）
-# 更新：2026-12-11 17:30（UTC+8）  可用：32 个
+# 更新：2026-12-12 00:05（UTC+8）  可用：26 个
 # 仅适合临时应急，勿登录重要账号。来源：free18/v2ray · ermaozi/get_subscribe · Pawdroid/Free-servers
 mixed-port: 7890
 allow-lan: false
@@ -7,9 +7,33 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
+- type: vless
+  name: 🇸🇬 新加坡 01
+  server: 66.90.116.135
+  port: 443
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
+- type: ss
+  name: 🇬🇧 英国 01
+  server: 18.133.222.237
+  port: 443
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: ss
   name: 🇮🇹 意大利 01
-  server: 202.50.253.36
+  server: 202.50.253.27
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -18,70 +42,7 @@ proxies:
   skip-cert-verify: false
 - type: ss
   name: 🇮🇹 意大利 02
-  server: 202.50.253.90
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 03
-  server: 202.50.253.63
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 04
   server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇭🇰 香港 01
-  type: vless
-  server: 8.217.1.203
-  port: 8443
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  udp: true
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  flow: xtls-rprx-vision
-- type: ss
-  name: 🇮🇹 意大利 05
-  server: 202.50.253.18
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇩🇪 德国 01
-  server: 1y1q6-de2.happy-cozy.com
-  port: 443
-  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
-  udp: true
-  tls: true
-  servername: deepl.com
-  sni: deepl.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
-    short-id: 0b13a6123f41
-- type: ss
-  name: 🇮🇹 意大利 06
-  server: 202.50.253.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -90,7 +51,7 @@ proxies:
   skip-cert-verify: false
 - type: vless
   name: 🇳🇴 挪威 01
-  server: 91.217.206.61
+  server: no2.starmy.store
   port: 443
   uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
@@ -103,49 +64,68 @@ proxies:
   reality-opts:
     public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
     short-id: e956f10dc81ca4e0
+- type: vless
+  name: 🇯🇵 日本 01
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- type: vless
+  name: 🇩🇪 德国 01
+  server: 179.254.148.55
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: ger4.nfnpx.online
+  sni: ger4.nfnpx.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
 - type: ss
-  name: 🇮🇹 意大利 07
-  server: 202.50.253.27
+  name: 🇮🇹 意大利 03
+  server: 202.50.253.99
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- type: vless
-  name: 🇸🇪 瑞典 01
-  server: 88.216.130.52
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  udp: true
-  tls: true
-  servername: cloud.on3ok.com
-  sni: cloud.on3ok.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
-    short-id: d1a124bd123d6fd6
-  network: grpc
-  grpc-opts:
-    grpc-service-name: api.v1.StreamService
-- type: vless
-  name: 🇩🇪 德国 02
-  server: 212.17.225.65
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: ger10.starmy.store
-  sni: ger10.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
 - type: ss
-  name: 🇮🇹 意大利 08
+  name: 🇮🇹 意大利 04
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸 美国 01
+  type: vless
+  server: 199.195.254.136
+  port: 27393
+  uuid: a3d18bab-1760-4002-8d81-41cb3b9fa77a
+  udp: true
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w
+    short-id: a827c5c49e9bcf48
+- type: ss
+  name: 🇮🇹 意大利 05
   server: 202.50.253.81
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -154,11 +134,11 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: ss
-  name: 🇬🇧 英国 01
-  server: 18.133.222.237
-  port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
+  name: 🇮🇹 意大利 06
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
@@ -178,34 +158,23 @@ proxies:
     public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
     short-id: ee91aef543760cea
 - type: vless
-  name: 🇳🇱 荷兰 01
-  server: c2a3fcg.de27.hopnode.icu
+  name: 🇫🇷 法国 02
+  server: fr3.starmy.store
   port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  sni: c2a3fcg.de27.hopnode.icu
+  servername: fr3.starmy.store
+  sni: fr3.starmy.store
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-- type: hysteria2
-  name: 🇸🇬 新加坡 01
-  server: 13.214.136.57
-  port: 50000
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  udp: true
-  servername: sg-transit-2.nebulacloud.win
-  sni: sg-transit-2.nebulacloud.win
-  skip-cert-verify: false
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
 - type: ss
-  name: 🇮🇹 意大利 09
-  server: 202.50.253.72
+  name: 🇮🇹 意大利 07
+  server: 202.50.253.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -213,87 +182,24 @@ proxies:
   tls: false
   skip-cert-verify: false
 - type: vless
-  name: 🇩🇪 德国 03
-  server: 179.254.148.55
+  name: 🇩🇪 德国 02
+  server: 153.56.230.6
   port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
-  servername: ger4.nfnpx.online
-  sni: ger4.nfnpx.online
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-- type: vless
-  name: 🇸🇬 新加坡 02
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
 - type: vless
   name: 🇫🇮 芬兰 01
-  server: static.237.152.62.46.clients.your-server.de
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  servername: hy.cksurge.ir
-  sni: hy.cksurge.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- type: vless
-  name: 🇵🇱 波兰 01
-  server: 199.19.77.29
-  port: 443
-  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: 6afe6ft.ee1.hopnode.icu
-  sni: 6afe6ft.ee1.hopnode.icu
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
-    short-id: 83ccdf1a74af46f1
-- name: 🇺🇸 美国 01
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇹🇼 台湾 01
-  type: vless
-  server: 154.9.247.40
-  port: 443
-  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
-  udp: true
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
-    short-id: 67e88077ab331caa
-  flow: xtls-rprx-vision
-- type: vless
-  name: 🇫🇮 芬兰 02
   server: 46.62.152.237
   port: 8009
   uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
@@ -303,8 +209,17 @@ proxies:
   sni: hy.cksurge.ir
   skip-cert-verify: false
   client-fingerprint: chrome
+- type: ss
+  name: 🇬🇧 英国 02
+  server: 3.8.116.72
+  port: 443
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: vless
-  name: 🇸🇪 瑞典 02
+  name: 🇸🇪 瑞典 01
   server: 88.216.130.35
   port: 443
   uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
@@ -320,54 +235,62 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: sync.v1.RelayService
-- type: vless
-  name: 🇳🇴 挪威 02
-  server: no2.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: no2.starmy.store
-  sni: no2.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
 - type: ss
-  name: 🇬🇧 英国 02
-  server: 3.8.116.72
-  port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
+  name: 🇮🇹 意大利 08
+  server: 202.50.253.45
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇳🇱 荷兰 01
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  tls: true
+  servername: api-v2.adhara.gripe
+  client-fingerprint: firefox
+  alpn:
+  - h2
+  flow: xtls-rprx-vision
+- type: trojan
+  name: 🇺🇸 美国 02
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
 - type: vless
   name: 🌐 其他 01
-  server: 196.196.148.187
+  server: 196.196.148.234
   port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: 33999at.de22.hopnode.icu
-  sni: 33999at.de22.hopnode.icu
+  servername: 8cc3e3t.us12.safetunn.shop
+  sni: 8cc3e3t.us12.safetunn.shop
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   reality-opts:
-    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-    short-id: 217d9020b82aa769
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
 - type: vless
   name: 🌐 其他 02
-  server: static-7wpa.sagereef.org
+  server: 45.95.169.31
   port: 443
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   udp: true
   tls: true
-  servername: static-7wpa.sagereef.org
-  sni: static-7wpa.sagereef.org
+  servername: cloud-3ijg.sagereef.org
+  sni: cloud-3ijg.sagereef.org
   skip-cert-verify: false
   alpn:
   - h2
@@ -393,53 +316,48 @@ proxies:
     grpc-service-name: mobile.api.Event
 - type: vless
   name: 🌐 其他 04
-  server: 185.177.73.146
+  server: static-7wpa.sagereef.org
   port: 443
-  uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
-  flow: xtls-rprx-vision
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   udp: true
   tls: true
-  servername: www.apple.com
-  sni: www.apple.com
+  servername: static-7wpa.sagereef.org
+  sni: static-7wpa.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
-    short-id: 288eaa92
+  alpn:
+  - h2
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - DIRECT
+  - 🇸🇬 新加坡 01
+  - 🇬🇧 英国 01
   - 🇮🇹 意大利 01
   - 🇮🇹 意大利 02
+  - 🇳🇴 挪威 01
+  - 🇯🇵 日本 01
+  - 🇩🇪 德国 01
   - 🇮🇹 意大利 03
   - 🇮🇹 意大利 04
-  - 🇭🇰 香港 01
-  - 🇮🇹 意大利 05
-  - 🇩🇪 德国 01
-  - 🇮🇹 意大利 06
-  - 🇳🇴 挪威 01
-  - 🇮🇹 意大利 07
-  - 🇸🇪 瑞典 01
-  - 🇩🇪 德国 02
-  - 🇮🇹 意大利 08
-  - 🇬🇧 英国 01
-  - 🇫🇷 法国 01
-  - 🇳🇱 荷兰 01
-  - 🇸🇬 新加坡 01
-  - 🇮🇹 意大利 09
-  - 🇩🇪 德国 03
-  - 🇸🇬 新加坡 02
-  - 🇫🇮 芬兰 01
-  - 🇵🇱 波兰 01
   - 🇺🇸 美国 01
-  - 🇹🇼 台湾 01
-  - 🇫🇮 芬兰 02
-  - 🇸🇪 瑞典 02
-  - 🇳🇴 挪威 02
+  - 🇮🇹 意大利 05
+  - 🇮🇹 意大利 06
+  - 🇫🇷 法国 01
+  - 🇫🇷 法国 02
+  - 🇮🇹 意大利 07
+  - 🇩🇪 德国 02
+  - 🇫🇮 芬兰 01
   - 🇬🇧 英国 02
+  - 🇸🇪 瑞典 01
+  - 🇮🇹 意大利 08
+  - 🇳🇱 荷兰 01
+  - 🇺🇸 美国 02
   - 🌐 其他 01
   - 🌐 其他 02
   - 🌐 其他 03
@@ -450,34 +368,28 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
+  - 🇸🇬 新加坡 01
+  - 🇬🇧 英国 01
   - 🇮🇹 意大利 01
   - 🇮🇹 意大利 02
+  - 🇳🇴 挪威 01
+  - 🇯🇵 日本 01
+  - 🇩🇪 德国 01
   - 🇮🇹 意大利 03
   - 🇮🇹 意大利 04
-  - 🇭🇰 香港 01
-  - 🇮🇹 意大利 05
-  - 🇩🇪 德国 01
-  - 🇮🇹 意大利 06
-  - 🇳🇴 挪威 01
-  - 🇮🇹 意大利 07
-  - 🇸🇪 瑞典 01
-  - 🇩🇪 德国 02
-  - 🇮🇹 意大利 08
-  - 🇬🇧 英国 01
-  - 🇫🇷 法国 01
-  - 🇳🇱 荷兰 01
-  - 🇸🇬 新加坡 01
-  - 🇮🇹 意大利 09
-  - 🇩🇪 德国 03
-  - 🇸🇬 新加坡 02
-  - 🇫🇮 芬兰 01
-  - 🇵🇱 波兰 01
   - 🇺🇸 美国 01
-  - 🇹🇼 台湾 01
-  - 🇫🇮 芬兰 02
-  - 🇸🇪 瑞典 02
-  - 🇳🇴 挪威 02
+  - 🇮🇹 意大利 05
+  - 🇮🇹 意大利 06
+  - 🇫🇷 法国 01
+  - 🇫🇷 法国 02
+  - 🇮🇹 意大利 07
+  - 🇩🇪 德国 02
+  - 🇫🇮 芬兰 01
   - 🇬🇧 英国 02
+  - 🇸🇪 瑞典 01
+  - 🇮🇹 意大利 08
+  - 🇳🇱 荷兰 01
+  - 🇺🇸 美国 02
   - 🌐 其他 01
   - 🌐 其他 02
   - 🌐 其他 03
