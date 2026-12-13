@@ -1,5 +1,5 @@
 # 海湾情报局 · 每日免费节点（本机实测版）
-# 更新：2026-12-12 00:05（UTC+8）  可用：26 个
+# 更新：2026-12-13 11:27（UTC+8）  可用：140 个
 # 仅适合临时应急，勿登录重要账号。来源：free18/v2ray · ermaozi/get_subscribe · Pawdroid/Free-servers
 mixed-port: 7890
 allow-lan: false
@@ -7,65 +7,43 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- type: vless
-  name: 🇸🇬 新加坡 01
-  server: 66.90.116.135
-  port: 443
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.apple.com
-  sni: www.apple.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-- type: ss
-  name: 🇬🇧 英国 01
-  server: 18.133.222.237
-  port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 01
-  server: 202.50.253.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 01
+  type: ss
+  server: 8.216.3.160
+  port: 5555
   cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 02
-  server: 202.50.253.54
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 02
+  type: ss
+  server: 8.211.130.59
+  port: 5555
   cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇳🇴 挪威 01
-  server: no2.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+- name: 🇯🇵 日本 03
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  servername: no2.starmy.store
-  sni: no2.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
-    short-id: e956f10dc81ca4e0
+- name: 🇯🇵 日本 04
+  type: ss
+  server: 47.74.17.125
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 05
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - type: vless
-  name: 🇯🇵 日本 01
+  name: 🇯🇵 日本 06
   server: 116.206.93.33
   port: 443
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
@@ -79,24 +57,128 @@ proxies:
   reality-opts:
     public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
     short-id: 9b395e284c122848
-- type: vless
-  name: 🇩🇪 德国 01
-  server: 179.254.148.55
+- name: 🇯🇵 日本 07
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 08
+  type: ss
+  server: 8.216.9.217
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 09
+  type: ss
+  server: 8.216.16.102
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇹🇼 台湾 01
+  type: trojan
+  server: zhilegelian444.bpca2026.top
   port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  udp: true
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+- name: 🇸🇬 新加坡 01
+  type: vless
+  server: 43.163.97.118
+  port: 8443
+  uuid: e64815c8-fb92-47aa-874c-fe34fa750ae7
   udp: true
   tls: true
-  servername: ger4.nfnpx.online
-  sni: ger4.nfnpx.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  servername: www.apple.com
+  client-fingerprint: chrome
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
+    public-key: TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc
+    short-id: 0123456789abcdef
+  flow: xtls-rprx-vision
+- name: 🇯🇵 日本 10
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇰🇷 韩国 01
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers: {}
+- name: 🇿🇦 南非 01
+  type: ss
+  server: 102.133.165.160
+  port: 16233
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 01
+  server: 202.50.253.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸 美国 01
+  type: ss
+  server: 38.91.107.188
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 11
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 荷兰 01
+  type: ss
+  server: 82.38.31.162
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇬🇧 英国 01
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 02
+  type: ss
+  server: 198.244.201.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 02
+  server: 202.50.253.72
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: ss
   name: 🇮🇹 意大利 03
-  server: 202.50.253.99
+  server: 202.50.253.90
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
@@ -105,75 +187,50 @@ proxies:
   skip-cert-verify: false
 - type: ss
   name: 🇮🇹 意大利 04
-  server: 202.50.253.36
+  server: 202.50.253.45
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   cipher: aes-256-gcm
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇺🇸 美国 01
-  type: vless
-  server: 199.195.254.136
-  port: 27393
-  uuid: a3d18bab-1760-4002-8d81-41cb3b9fa77a
+- name: 🇸🇪 瑞典 01
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: QNCSQOamj8nmYHLUNfsQ9ZhwexU5eGUW3TiNGzCxl3w
-    short-id: a827c5c49e9bcf48
+- name: 🇯🇵 日本 12
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇳🇱 荷兰 02
+  type: ss
+  server: 151.241.19.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 13
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇬🇧 英国 03
+  type: ss
+  server: 141.98.101.181
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
 - type: ss
   name: 🇮🇹 意大利 05
-  server: 202.50.253.81
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇮🇹 意大利 06
-  server: 202.50.253.72
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇫🇷 法国 01
-  server: 194.122.84.180
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: fr3.starmy.store
-  sni: fr3.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-- type: vless
-  name: 🇫🇷 法国 02
-  server: fr3.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: fr3.starmy.store
-  sni: fr3.starmy.store
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-- type: ss
-  name: 🇮🇹 意大利 07
   server: 202.50.253.63
   port: 19999
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -181,8 +238,670 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇫🇮 芬兰 01
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇯🇵 日本 14
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇩🇪 德国 01
+  type: vless
+  server: 104.18.40.114
+  port: 2096
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: iok990.pages.dev
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: iok990.pages.dev
+- type: ss
+  name: 🇮🇹 意大利 06
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸 美国 02
+  type: vless
+  server: uspanel.unixzone.us
+  port: 30016
+  uuid: 03dc60cb-a8d4-4226-93fe-0e6cbf77fe5a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /usserver
+    headers:
+      Host: uspanel.unixzone.us
 - type: vless
-  name: 🇩🇪 德国 02
+  name: 🇺🇸 美国 03
+  server: 172.66.3.197
+  port: 2087
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  udp: true
+  tls: true
+  servername: io2.nnnr.me
+  sni: io2.nnnr.me
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /content/wiki/img/proxyip=proxyip.sg.cmliussss.net
+    headers:
+      Host: io2.nnnr.me
+- name: 🇳🇱 荷兰 03
+  type: ss
+  server: 108.181.122.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: CJmTCCx7Ltud
+  udp: true
+- name: 🇯🇵 日本 15
+  type: ss
+  server: 8.216.17.52
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 07
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇫🇷 法国 01
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 04
+  type: ss
+  server: 178.83.185.156
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇳🇱 荷兰 05
+  type: ss
+  server: 82.38.31.181
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇸🇬 新加坡 02
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  network: ws
+  ws-opts:
+    path: /Telegram-XV2ry2?ed=2048
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+- name: 🇳🇱 荷兰 06
+  type: ss
+  server: 82.38.31.213
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 荷兰 07
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 荷兰 08
+  type: ss
+  server: 82.38.31.178
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 04
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇯🇵 日本 16
+  type: ss
+  server: 8.216.14.94
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 17
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇨🇭 瑞士 01
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 03
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+- name: 🇸🇬 新加坡 04
+  type: vless
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+- name: 🇺🇸 美国 04
+  type: ss
+  server: 23.150.152.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 05
+  type: ss
+  server: 141.98.101.178
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇳🇱 荷兰 09
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- type: vless
+  name: 🇺🇸 美国 05
+  server: 179.254.94.184
+  port: 443
+  uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.bing.com
+  sni: www.bing.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+    short-id: e6052385636f0700
+- type: trojan
+  name: 🇸🇬 新加坡 05
+  server: 91.243.81.119
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: keen-mammal.otter826.click
+  sni: keen-mammal.otter826.click
+  skip-cert-verify: false
+- name: 🇺🇸 美国 06
+  type: ss
+  server: 149.40.57.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 10
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 瑞士 02
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 02
+  type: ss
+  server: 213.202.208.199
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: 🇩🇪 德国 03
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇳🇱 荷兰 11
+  type: ss
+  server: 140.82.56.38
+  port: 8388
+  cipher: aes-256-gcm
+  password: iOaIXNsQXVIxwmkY
+  udp: true
+- name: 🇬🇧 英国 06
+  type: ss
+  server: 198.244.202.215
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 06
+  type: ss
+  server: 149.88.107.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 12
+  type: ss
+  server: 82.38.31.46
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 08
+  server: 202.50.253.54
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 13
+  type: ss
+  server: 82.38.31.207
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇳🇱 荷兰 14
+  type: ss
+  server: 193.29.139.198
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- type: vless
+  name: 🇷🇺 俄罗斯 01
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  sni: 90ac46t.msk1.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- name: 🇩🇪 德国 04
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 07
+  type: ss
+  server: 149.88.106.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 07
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 南非 02
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇩🇪 德国 05
+  type: ss
+  server: 34.241.13.130
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇯🇵 日本 18
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: vless
+  name: 🇳🇱 荷兰 15
+  server: 45.137.203.230
+  port: 443
+  uuid: 3da201a0-cf6c-4690-b767-2feece3f6026
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: kejeci.hagrid-connected.com
+  sni: kejeci.hagrid-connected.com
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+- type: vless
+  name: 🇳🇱 荷兰 16
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v2.adhara.gripe
+  sni: api-v2.adhara.gripe
+  skip-cert-verify: false
+  alpn:
+  - h2
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 02
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: trojan
+  name: 🇸🇬 新加坡 08
+  server: 81.28.13.180
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: precise-bream.otter826.click
+  sni: precise-bream.otter826.click
+  skip-cert-verify: false
+- type: vless
+  name: 🇫🇮 芬兰 02
+  server: 144.31.7.230
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: fin6.starmy.store
+  sni: fin6.starmy.store
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 2ps91pazzkPu0OEsaBfxc6HRrYGQyBc3xiSyIWWkDVw
+    short-id: a1de153fb7a7709c
+- name: 🇬🇧 英国 07
+  type: ss
+  server: 185.176.206.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: hysteria2
+  name: 🇵🇱 波兰 01
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  servername: 171.22.183.158
+  sni: 171.22.183.158
+  skip-cert-verify: false
+- type: vless
+  name: 🇨🇿 捷克 01
+  server: 103.200.28.8
+  port: 25812
+  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  udp: true
+  tls: true
+  servername: cz2.jetstoreapp.ru
+  sni: cz2.jetstoreapp.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
+    short-id: 8643513c64b7f35e
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7acacc2cc9d3
+- name: 🇫🇷 法国 03
+  type: vless
+  server: 177.1.187.228
+  port: 8443
+  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
+  udp: true
+  tls: true
+  servername: partners.gosuslugi.ru
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: 🇸🇬 新加坡 09
+  type: vless
+  server: www.gov.se
+  port: 8080
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+- name: 🇭🇰 香港 01
+  type: ss
+  server: 47.242.116.137
+  port: 10612
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- type: vless
+  name: 🇸🇪 瑞典 02
+  server: 48.102.143.203
+  port: 8443
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.oxaeprivett.online
+  sni: www.oxaeprivett.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk
+    short-id: a1b2c3d4e5f601
+- type: vless
+  name: 🇷🇺 俄罗斯 02
+  server: 168.113.187.116
+  port: 443
+  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: files.vpvi.store
+  sni: files.vpvi.store
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: ios
+- name: 🇫🇷 法国 04
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇬🇧 英国 08
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+- name: 🇳🇱 荷兰 17
+  type: ss
+  server: 156.67.120.205
+  port: 51628
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  udp: true
+- type: ss
+  name: 🇮🇹 意大利 09
+  server: 202.50.253.27
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇨🇦 加拿大 01
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- type: vless
+  name: 🇷🇺 俄罗斯 03
+  server: 37.228.117.66
+  port: 443
+  uuid: 188f83ee-2c07-410e-b4fa-186cd4e85c19
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: city-notes.ru
+  sni: city-notes.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ElHk6nPKYHoqOKpCjhat3QemQQj-0M1fkPkqlvhd8yE
+    short-id: 0ce2fa2646efd228
+- name: 🇮🇳 印度 01
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 13.140.56.100
+- name: 🇻🇳 越南 01
+  type: vless
+  server: 150.95.109.109
+  port: 2086
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  udp: true
+- type: vless
+  name: 🇺🇸 美国 08
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  sni: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇺🇸 美国 09
+  type: ss
+  server: 38.128.66.32
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇪🇪 爱沙尼亚 01
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  sni: 6eceedt.tr2.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- type: ss
+  name: 🇮🇹 意大利 10
+  server: 202.50.253.36
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇯🇵 日本 19
+  type: ss
+  server: 8.216.6.19
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- type: vless
+  name: 🇩🇪 德国 06
   server: 153.56.230.6
   port: 443
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -191,74 +910,59 @@ proxies:
   servername: 0592efg.us8.h1clayd.click
   sni: 0592efg.us8.h1clayd.click
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: edge
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
   network: grpc
   grpc-opts:
     grpc-service-name: 99f2107b03f8
-- type: vless
-  name: 🇫🇮 芬兰 01
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  servername: hy.cksurge.ir
-  sni: hy.cksurge.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- type: ss
-  name: 🇬🇧 英国 02
-  server: 3.8.116.72
-  port: 443
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  cipher: 2022-blake3-chacha20-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: vless
-  name: 🇸🇪 瑞典 01
-  server: 88.216.130.35
-  port: 443
-  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
-  udp: true
-  tls: true
-  servername: store.shiftsforge.com
-  sni: store.shiftsforge.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
-    short-id: 1ffa7edc68cbee82
-  network: grpc
-  grpc-opts:
-    grpc-service-name: sync.v1.RelayService
-- type: ss
-  name: 🇮🇹 意大利 08
-  server: 202.50.253.45
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 11
+  type: ss
+  server: 57.131.27.21
+  port: 8388
   cipher: aes-256-gcm
+  password: itzvpn@321
   udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 01
-  type: vless
-  server: 165.231.104.218
-  port: 8443
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+- name: 🇬🇧 英国 09
+  type: ss
+  server: 94.156.250.148
+  port: 7001
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- type: vless
+  name: 🇵🇱 波兰 02
+  server: pl4.starmy.store
+  port: 443
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: api-v2.adhara.gripe
-  client-fingerprint: firefox
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
+  servername: pl4.starmy.store
+  sni: pl4.starmy.store
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI
+    short-id: bf47abd5b860d382
+- name: 🇯🇵 日本 20
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇮🇹 意大利 12
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - type: trojan
-  name: 🇺🇸 美国 02
-  server: sclass-c2.catcat321.com
+  name: 🇺🇸 美国 10
+  server: 157.254.38.210
   port: 20003
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   udp: true
@@ -268,7 +972,312 @@ proxies:
   skip-cert-verify: false
   client-fingerprint: chrome
 - type: vless
-  name: 🌐 其他 01
+  name: 🇷🇺 俄罗斯 04
+  server: 185.189.195.19
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  sni: ktbglppbcjbtwbwidu.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: vless
+  name: 🇩🇪 德国 07
+  server: 35752dr.es1.hopnode.icu
+  port: 25330
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 35752dr.es1.hopnode.icu
+  sni: 35752dr.es1.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+    short-id: d5ecb7f638c7d229
+- type: vless
+  name: 🇸🇪 瑞典 03
+  server: 5.178.109.69
+  port: 443
+  uuid: 47316ab0-1d3c-4d73-bc55-9ca9ccfde361
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.tetrapak.com
+  sni: www.tetrapak.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw
+    short-id: af6daddea82034a1
+- name: 🇨🇦 加拿大 02
+  type: ss
+  server: 51.222.136.236
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇫🇷 法国 05
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- type: vless
+  name: 🇪🇪 爱沙尼亚 02
+  server: 79.182.72.1
+  port: 443
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  udp: true
+  tls: true
+  servername: 4d4f0et.ee5.safetunn.shop
+  sni: 4d4f0et.ee5.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+- name: 🇳🇱 荷兰 18
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇦🇪 阿联酋 01
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇩🇪 德国 08
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇫🇷 法国 06
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 瑞典 04
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  udp: true
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- type: hysteria2
+  name: 🇳🇱 荷兰 19
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  udp: true
+  servername: 171.22.183.158
+  sni: 171.22.183.158
+  skip-cert-verify: false
+- name: 🇦🇪 阿联酋 02
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇺🇸 美国 11
+  type: ss
+  server: 23.230.52.119
+  port: 42878
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  udp: true
+- type: vless
+  name: 🇷🇺 俄罗斯 05
+  server: 46.243.234.230
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  tls: true
+  servername: burstwe.net
+  sni: burstwe.net
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  network: ws
+  ws-opts:
+    path: /api/v2/events
+    headers:
+      Host: burstwe.net
+- type: hysteria2
+  name: 🇧🇷 巴西 01
+  server: 137.131.177.121
+  port: 20000
+  password: z/yIxn3sBV03PkAxbnX8rg==
+  udp: true
+  servername: hy2-br.whuiy.xyz
+  sni: hy2-br.whuiy.xyz
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: z/yIxn3sBV03PkAxbnX8rg==
+- name: 🇬🇧 英国 10
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- type: vless
+  name: 🇳🇱 荷兰 20
+  server: 71b840t.de40.hopnode.icu
+  port: 443
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
+  udp: true
+  tls: true
+  servername: 71b840t.de40.hopnode.icu
+  sni: 71b840t.de40.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+- type: vless
+  name: 🇺🇦 乌克兰 01
+  server: 91.196.163.185
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  servername: uk1.connectsuite.org
+  sni: uk1.connectsuite.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- type: vless
+  name: 🇳🇱 荷兰 21
+  server: a67a39g.us12.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: true
+  servername: a67a39g.us12.safetunn.shop
+  sni: a67a39g.us12.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- name: 🇸🇪 瑞典 05
+  type: vless
+  server: 136.148.214.36
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
+  name: 🇳🇱 荷兰 22
+  server: 155.94.135.189
+  port: 443
+  uuid: 47316ab0-1d3c-4d73-bc55-9ca9ccfde361
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.youfone.nl
+  sni: www.youfone.nl
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: PnSPGw6z-U5BBeCjrIGgeNCxrU-S7wFj4UYkknzPbyc
+    short-id: 8668e0654a4b6c93
+- type: trojan
+  name: 🇺🇸 美国 12
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- type: hysteria2
+  name: 🇦🇪 阿联酋 03
+  server: 128.254.186.113
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  udp: true
+  servername: mother-earth.fyi
+  sni: mother-earth.fyi
+  skip-cert-verify: false
+- name: 🇬🇧 英国 11
+  type: ss
+  server: 142.202.51.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌐 其他 01
+  type: hysteria2
+  server: 129.159.156.109
+  port: 50160
+  password: f25f19f29ce3fb53a35bf1b35b452a43
+  skip-cert-verify: true
+  sni: www.bing.com
+- name: 🌐 其他 02
+  type: hysteria2
+  server: 128.254.186.163
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  skip-cert-verify: false
+  sni: mother-earth.fyi
+- type: vless
+  name: 🌐 其他 03
+  server: 88.218.92.157
+  port: 8443
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  servername: v2n4.11676767.xyz
+  sni: v2n4.11676767.xyz
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: v2n4.11676767.xyz
+- type: vless
+  name: 🌐 其他 04
   server: 196.196.148.234
   port: 443
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
@@ -282,117 +1291,330 @@ proxies:
   reality-opts:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
-- type: vless
-  name: 🌐 其他 02
-  server: 45.95.169.31
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- type: trojan
+  name: 🌐 其他 05
+  server: 156.226.174.41
+  port: 3232
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
   udp: true
   tls: true
-  servername: cloud-3ijg.sagereef.org
-  sni: cloud-3ijg.sagereef.org
+  servername: t29.emnode.top
+  sni: t29.emnode.top
   skip-cert-verify: false
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+- name: 🌐 其他 06
+  type: hysteria2
+  server: hysteria.udpgw.com
+  port: 8443
+  password: HowdyHysteria2023w0W
+  skip-cert-verify: true
+  sni: sni-here.com
+  obfs: salamander
+  obfs-password: HysteriaHowdy
 - type: vless
-  name: 🌐 其他 03
-  server: 150.40.126.36
+  name: 🌐 其他 07
+  server: 196.196.148.227
   port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
   udp: true
   tls: true
-  servername: static-7wpa.sagereef.org
-  sni: static-7wpa.sagereef.org
+  servername: 6d0d3ct.se5.h1clayd.shop
+  sni: 6d0d3ct.se5.h1clayd.shop
   skip-cert-verify: false
-  alpn:
-  - h2
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- type: vless
-  name: 🌐 其他 04
-  server: static-7wpa.sagereef.org
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  udp: true
-  tls: true
-  servername: static-7wpa.sagereef.org
-  sni: static-7wpa.sagereef.org
-  skip-cert-verify: false
-  alpn:
-  - h2
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - 🇸🇬 新加坡 01
-  - 🇬🇧 英国 01
-  - 🇮🇹 意大利 01
-  - 🇮🇹 意大利 02
-  - 🇳🇴 挪威 01
   - 🇯🇵 日本 01
-  - 🇩🇪 德国 01
+  - 🇯🇵 日本 02
+  - 🇯🇵 日本 03
+  - 🇯🇵 日本 04
+  - 🇯🇵 日本 05
+  - 🇯🇵 日本 06
+  - 🇯🇵 日本 07
+  - 🇯🇵 日本 08
+  - 🇯🇵 日本 09
+  - 🇹🇼 台湾 01
+  - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 10
+  - 🇰🇷 韩国 01
+  - 🇿🇦 南非 01
+  - 🇮🇹 意大利 01
+  - 🇺🇸 美国 01
+  - 🇯🇵 日本 11
+  - 🇳🇱 荷兰 01
+  - 🇬🇧 英国 01
+  - 🇬🇧 英国 02
+  - 🇮🇹 意大利 02
   - 🇮🇹 意大利 03
   - 🇮🇹 意大利 04
-  - 🇺🇸 美国 01
-  - 🇮🇹 意大利 05
-  - 🇮🇹 意大利 06
-  - 🇫🇷 法国 01
-  - 🇫🇷 法国 02
-  - 🇮🇹 意大利 07
-  - 🇩🇪 德国 02
-  - 🇫🇮 芬兰 01
-  - 🇬🇧 英国 02
   - 🇸🇪 瑞典 01
-  - 🇮🇹 意大利 08
-  - 🇳🇱 荷兰 01
+  - 🇯🇵 日本 12
+  - 🇳🇱 荷兰 02
+  - 🇯🇵 日本 13
+  - 🇬🇧 英国 03
+  - 🇮🇹 意大利 05
+  - 🇫🇮 芬兰 01
+  - 🇯🇵 日本 14
+  - 🇩🇪 德国 01
+  - 🇮🇹 意大利 06
   - 🇺🇸 美国 02
+  - 🇺🇸 美国 03
+  - 🇳🇱 荷兰 03
+  - 🇯🇵 日本 15
+  - 🇮🇹 意大利 07
+  - 🇫🇷 法国 01
+  - 🇳🇱 荷兰 04
+  - 🇳🇱 荷兰 05
+  - 🇸🇬 新加坡 02
+  - 🇳🇱 荷兰 06
+  - 🇳🇱 荷兰 07
+  - 🇳🇱 荷兰 08
+  - 🇬🇧 英国 04
+  - 🇯🇵 日本 16
+  - 🇯🇵 日本 17
+  - 🇨🇭 瑞士 01
+  - 🇸🇬 新加坡 03
+  - 🇸🇬 新加坡 04
+  - 🇺🇸 美国 04
+  - 🇬🇧 英国 05
+  - 🇳🇱 荷兰 09
+  - 🇺🇸 美国 05
+  - 🇸🇬 新加坡 05
+  - 🇺🇸 美国 06
+  - 🇳🇱 荷兰 10
+  - 🇨🇭 瑞士 02
+  - 🇩🇪 德国 02
+  - 🇩🇪 德国 03
+  - 🇳🇱 荷兰 11
+  - 🇬🇧 英国 06
+  - 🇸🇬 新加坡 06
+  - 🇳🇱 荷兰 12
+  - 🇮🇹 意大利 08
+  - 🇳🇱 荷兰 13
+  - 🇳🇱 荷兰 14
+  - 🇷🇺 俄罗斯 01
+  - 🇩🇪 德国 04
+  - 🇸🇬 新加坡 07
+  - 🇺🇸 美国 07
+  - 🇿🇦 南非 02
+  - 🇩🇪 德国 05
+  - 🇯🇵 日本 18
+  - 🇳🇱 荷兰 15
+  - 🇳🇱 荷兰 16
+  - 🇫🇷 法国 02
+  - 🇸🇬 新加坡 08
+  - 🇫🇮 芬兰 02
+  - 🇬🇧 英国 07
+  - 🇵🇱 波兰 01
+  - 🇨🇿 捷克 01
+  - 🇫🇷 法国 03
+  - 🇸🇬 新加坡 09
+  - 🇭🇰 香港 01
+  - 🇸🇪 瑞典 02
+  - 🇷🇺 俄罗斯 02
+  - 🇫🇷 法国 04
+  - 🇬🇧 英国 08
+  - 🇳🇱 荷兰 17
+  - 🇮🇹 意大利 09
+  - 🇨🇦 加拿大 01
+  - 🇷🇺 俄罗斯 03
+  - 🇮🇳 印度 01
+  - 🇻🇳 越南 01
+  - 🇺🇸 美国 08
+  - 🇺🇸 美国 09
+  - 🇪🇪 爱沙尼亚 01
+  - 🇮🇹 意大利 10
+  - 🇯🇵 日本 19
+  - 🇩🇪 德国 06
+  - 🇮🇹 意大利 11
+  - 🇬🇧 英国 09
+  - 🇵🇱 波兰 02
+  - 🇯🇵 日本 20
+  - 🇮🇹 意大利 12
+  - 🇺🇸 美国 10
+  - 🇷🇺 俄罗斯 04
+  - 🇩🇪 德国 07
+  - 🇸🇪 瑞典 03
+  - 🇨🇦 加拿大 02
+  - 🇫🇷 法国 05
+  - 🇪🇪 爱沙尼亚 02
+  - 🇳🇱 荷兰 18
+  - 🇦🇪 阿联酋 01
+  - 🇩🇪 德国 08
+  - 🇫🇷 法国 06
+  - 🇸🇪 瑞典 04
+  - 🇳🇱 荷兰 19
+  - 🇦🇪 阿联酋 02
+  - 🇺🇸 美国 11
+  - 🇷🇺 俄罗斯 05
+  - 🇧🇷 巴西 01
+  - 🇬🇧 英国 10
+  - 🇳🇱 荷兰 20
+  - 🇺🇦 乌克兰 01
+  - 🇳🇱 荷兰 21
+  - 🇸🇪 瑞典 05
+  - 🇳🇱 荷兰 22
+  - 🇺🇸 美国 12
+  - 🇦🇪 阿联酋 03
+  - 🇬🇧 英国 11
   - 🌐 其他 01
   - 🌐 其他 02
   - 🌐 其他 03
   - 🌐 其他 04
+  - 🌐 其他 05
+  - 🌐 其他 06
+  - 🌐 其他 07
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇸🇬 新加坡 01
-  - 🇬🇧 英国 01
-  - 🇮🇹 意大利 01
-  - 🇮🇹 意大利 02
-  - 🇳🇴 挪威 01
   - 🇯🇵 日本 01
-  - 🇩🇪 德国 01
+  - 🇯🇵 日本 02
+  - 🇯🇵 日本 03
+  - 🇯🇵 日本 04
+  - 🇯🇵 日本 05
+  - 🇯🇵 日本 06
+  - 🇯🇵 日本 07
+  - 🇯🇵 日本 08
+  - 🇯🇵 日本 09
+  - 🇹🇼 台湾 01
+  - 🇸🇬 新加坡 01
+  - 🇯🇵 日本 10
+  - 🇰🇷 韩国 01
+  - 🇿🇦 南非 01
+  - 🇮🇹 意大利 01
+  - 🇺🇸 美国 01
+  - 🇯🇵 日本 11
+  - 🇳🇱 荷兰 01
+  - 🇬🇧 英国 01
+  - 🇬🇧 英国 02
+  - 🇮🇹 意大利 02
   - 🇮🇹 意大利 03
   - 🇮🇹 意大利 04
-  - 🇺🇸 美国 01
-  - 🇮🇹 意大利 05
-  - 🇮🇹 意大利 06
-  - 🇫🇷 法国 01
-  - 🇫🇷 法国 02
-  - 🇮🇹 意大利 07
-  - 🇩🇪 德国 02
-  - 🇫🇮 芬兰 01
-  - 🇬🇧 英国 02
   - 🇸🇪 瑞典 01
-  - 🇮🇹 意大利 08
-  - 🇳🇱 荷兰 01
+  - 🇯🇵 日本 12
+  - 🇳🇱 荷兰 02
+  - 🇯🇵 日本 13
+  - 🇬🇧 英国 03
+  - 🇮🇹 意大利 05
+  - 🇫🇮 芬兰 01
+  - 🇯🇵 日本 14
+  - 🇩🇪 德国 01
+  - 🇮🇹 意大利 06
   - 🇺🇸 美国 02
+  - 🇺🇸 美国 03
+  - 🇳🇱 荷兰 03
+  - 🇯🇵 日本 15
+  - 🇮🇹 意大利 07
+  - 🇫🇷 法国 01
+  - 🇳🇱 荷兰 04
+  - 🇳🇱 荷兰 05
+  - 🇸🇬 新加坡 02
+  - 🇳🇱 荷兰 06
+  - 🇳🇱 荷兰 07
+  - 🇳🇱 荷兰 08
+  - 🇬🇧 英国 04
+  - 🇯🇵 日本 16
+  - 🇯🇵 日本 17
+  - 🇨🇭 瑞士 01
+  - 🇸🇬 新加坡 03
+  - 🇸🇬 新加坡 04
+  - 🇺🇸 美国 04
+  - 🇬🇧 英国 05
+  - 🇳🇱 荷兰 09
+  - 🇺🇸 美国 05
+  - 🇸🇬 新加坡 05
+  - 🇺🇸 美国 06
+  - 🇳🇱 荷兰 10
+  - 🇨🇭 瑞士 02
+  - 🇩🇪 德国 02
+  - 🇩🇪 德国 03
+  - 🇳🇱 荷兰 11
+  - 🇬🇧 英国 06
+  - 🇸🇬 新加坡 06
+  - 🇳🇱 荷兰 12
+  - 🇮🇹 意大利 08
+  - 🇳🇱 荷兰 13
+  - 🇳🇱 荷兰 14
+  - 🇷🇺 俄罗斯 01
+  - 🇩🇪 德国 04
+  - 🇸🇬 新加坡 07
+  - 🇺🇸 美国 07
+  - 🇿🇦 南非 02
+  - 🇩🇪 德国 05
+  - 🇯🇵 日本 18
+  - 🇳🇱 荷兰 15
+  - 🇳🇱 荷兰 16
+  - 🇫🇷 法国 02
+  - 🇸🇬 新加坡 08
+  - 🇫🇮 芬兰 02
+  - 🇬🇧 英国 07
+  - 🇵🇱 波兰 01
+  - 🇨🇿 捷克 01
+  - 🇫🇷 法国 03
+  - 🇸🇬 新加坡 09
+  - 🇭🇰 香港 01
+  - 🇸🇪 瑞典 02
+  - 🇷🇺 俄罗斯 02
+  - 🇫🇷 法国 04
+  - 🇬🇧 英国 08
+  - 🇳🇱 荷兰 17
+  - 🇮🇹 意大利 09
+  - 🇨🇦 加拿大 01
+  - 🇷🇺 俄罗斯 03
+  - 🇮🇳 印度 01
+  - 🇻🇳 越南 01
+  - 🇺🇸 美国 08
+  - 🇺🇸 美国 09
+  - 🇪🇪 爱沙尼亚 01
+  - 🇮🇹 意大利 10
+  - 🇯🇵 日本 19
+  - 🇩🇪 德国 06
+  - 🇮🇹 意大利 11
+  - 🇬🇧 英国 09
+  - 🇵🇱 波兰 02
+  - 🇯🇵 日本 20
+  - 🇮🇹 意大利 12
+  - 🇺🇸 美国 10
+  - 🇷🇺 俄罗斯 04
+  - 🇩🇪 德国 07
+  - 🇸🇪 瑞典 03
+  - 🇨🇦 加拿大 02
+  - 🇫🇷 法国 05
+  - 🇪🇪 爱沙尼亚 02
+  - 🇳🇱 荷兰 18
+  - 🇦🇪 阿联酋 01
+  - 🇩🇪 德国 08
+  - 🇫🇷 法国 06
+  - 🇸🇪 瑞典 04
+  - 🇳🇱 荷兰 19
+  - 🇦🇪 阿联酋 02
+  - 🇺🇸 美国 11
+  - 🇷🇺 俄罗斯 05
+  - 🇧🇷 巴西 01
+  - 🇬🇧 英国 10
+  - 🇳🇱 荷兰 20
+  - 🇺🇦 乌克兰 01
+  - 🇳🇱 荷兰 21
+  - 🇸🇪 瑞典 05
+  - 🇳🇱 荷兰 22
+  - 🇺🇸 美国 12
+  - 🇦🇪 阿联酋 03
+  - 🇬🇧 英国 11
   - 🌐 其他 01
   - 🌐 其他 02
   - 🌐 其他 03
   - 🌐 其他 04
+  - 🌐 其他 05
+  - 🌐 其他 06
+  - 🌐 其他 07
 rules:
 - MATCH,🚀 节点选择
